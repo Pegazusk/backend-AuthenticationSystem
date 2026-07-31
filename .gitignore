@@ -1,0 +1,75 @@
+# Dependencies
+/packages/
+/node_modules/
+
+# Tools
+/tools/
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / Rider temporary files
+.vs/
+.idea/
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+
+# Files built by Visual Studio
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.pch
+*.pdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pid
+*.pid.lock
+*.suo
+*.tlog
+*.vsix
+*.vsixlangpack
+*.vsixmanifest
+*.visualState
+
+# Dotnet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Environment files - IMPORTANT: Never commit secrets
+appsettings.Development.json
+.env
+
+# Misc
+*.DotSettings
+*.dbmdl
+*.mdf
+*.ldf
+*.bak
